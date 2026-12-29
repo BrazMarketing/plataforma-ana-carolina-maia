@@ -1,0 +1,36 @@
+/* Identidade: paleta e tipografia do moodboard */
+:root{
+  color-scheme:light;
+  --amarelo:#FDCB2F; --amarelo-claro:#FFE6BA; --creme:#FFF7E1; --areia:#D9C9A8;
+  --oliva:#3A3424; --preto:#0F0F0F; --branco:#fff;
+  --linha:#E9DFC8; --texto:#4A4433;
+  --titulo:"Playfair Display",Georgia,serif; --corpo:Montserrat,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--branco);color:var(--texto);font:400 16px/1.65 var(--corpo);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:var(--titulo);font-weight:500;color:var(--preto);line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}ul,ol{margin:0;padding:0;list-style:none}img{display:block;max-width:100%}
+a{color:inherit}button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--preto);outline-offset:3px;border-radius:6px}
+.botao{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 30px;border-radius:14px;border:1.5px solid var(--amarelo);background:var(--amarelo);color:var(--preto);font-weight:600;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s}
+.botao:hover{background:#f3bd12;border-color:#f3bd12}
+.botao.contorno{background:transparent;border-color:var(--preto)}
+.botao.contorno:hover{background:var(--preto);color:var(--branco)}
+.botao.menor{min-height:46px;padding:10px 20px;font-size:14px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--preto);font:500 19px/1.2 var(--titulo);white-space:nowrap}
+.marca img{width:44px;height:auto}
+/* tudo que ainda depende da doutora leva esta etiqueta */
+.confirmar{display:inline-block;padding:2px 9px;border:1px dashed #94845c;border-radius:6px;background:var(--branco);color:var(--oliva);font:500 13px/1.5 var(--corpo);white-space:nowrap}
+.breve{display:inline-block;padding:3px 11px;border-radius:8px;background:var(--amarelo-claro);color:var(--oliva);font:500 13px/1.5 var(--corpo)}
+/* capas dos materiais, desenhadas em CSS */
+.capa{container-type:inline-size;position:relative;display:block;aspect-ratio:3/4;overflow:hidden;border-radius:3px 8px 8px 3px;background:var(--amarelo);color:var(--preto);box-shadow:0 24px 44px -18px rgba(58,52,36,.5)}
+.capa::before{content:"";position:absolute;inset:0 auto 0 0;width:4%;background:linear-gradient(90deg,rgba(0,0,0,.13),transparent);z-index:1}
+.capa b{position:absolute;left:10%;right:8%;top:9%;font:500 14.5cqw/1.04 var(--titulo);letter-spacing:-.01em}
+.capa small{position:absolute;left:10%;bottom:7%;font:500 4.6cqw/1.3 var(--corpo)}
+.capa svg{position:absolute;right:-20%;bottom:-6%;width:98%;fill:#F0B50F}
+.capa.mapa{background:var(--creme)}.capa.mapa svg{fill:var(--amarelo-claro)}
+.capa.conversas{background:var(--oliva);color:var(--creme)}.capa.conversas svg{fill:#4c4531}
+#aviso{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);width:max-content;max-width:calc(100vw - 32px);padding:14px 22px;border-radius:12px;background:var(--preto);color:var(--branco);font-size:15px;opacity:0;visibility:hidden;transition:.25s;z-index:50}
+#aviso.ver{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
